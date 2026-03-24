@@ -16,9 +16,6 @@ public class PlayersController {
     @Autowired
     PlayersService playersService;
 
-    public PlayersController(PlayersService playersService) {
-        this.playersService = playersService;
-    }
 
     @PostMapping("/addplayer")
     public ResponseEntity<String> addPlayer(@RequestBody Players player){

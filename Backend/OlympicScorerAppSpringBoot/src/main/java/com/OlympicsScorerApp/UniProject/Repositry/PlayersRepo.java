@@ -12,5 +12,5 @@ import java.util.Optional;
 public interface PlayersRepo extends JpaRepository<Players,Integer> {
     List<Players> findByplayerName(String name);
 
-    Optional<List<Players>>findByIdAndName(int id, String name);
+    Optional<List<Players>>findByPlayerIdAndPlayerName(int id, String name);
 }

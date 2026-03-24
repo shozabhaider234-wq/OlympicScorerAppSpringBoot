@@ -104,7 +104,7 @@ public class PlayersService {
 
     public ResponseEntity<List<Players>> getPlayersByNameAndId(int id,String name) {
         try {
-            List<Players> players = playersRepo.findByIdAndName(id,name).orElse(null);
+            List<Players> players = playersRepo.findByPlayerIdAndPlayerName(id,name).orElse(null);
 
             if (players == null){
                 return new ResponseEntity<>(HttpStatus.NOT_FOUND);
